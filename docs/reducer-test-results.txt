@@ -1,0 +1,116 @@
+
+> smart-trip-planner@1.0.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: day add and rename
+ok 1 - day add and rename
+  ---
+  duration_ms: 3.942061
+  type: 'test'
+  ...
+# Subtest: archive and restore
+ok 2 - archive and restore
+  ---
+  duration_ms: 0.439354
+  type: 'test'
+  ...
+# Subtest: add, edit and delete card without mutating originals
+ok 3 - add, edit and delete card without mutating originals
+  ---
+  duration_ms: 0.378262
+  type: 'test'
+  ...
+# Subtest: daily rollup and overpacked calculation
+ok 4 - daily rollup and overpacked calculation
+  ---
+  duration_ms: 0.999751
+  type: 'test'
+  ...
+# Subtest: move across days
+ok 5 - move across days
+  ---
+  duration_ms: 0.532105
+  type: 'test'
+  ...
+# Subtest: reorder within day
+ok 6 - reorder within day
+  ---
+  duration_ms: 0.322377
+  type: 'test'
+  ...
+# Subtest: budget update
+ok 7 - budget update
+  ---
+  duration_ms: 0.33077
+  type: 'test'
+  ...
+# Subtest: multi-level undo redo
+ok 8 - multi-level undo redo
+  ---
+  duration_ms: 0.633117
+  type: 'test'
+  ...
+# Subtest: optimistic rollback keeps a later independent change
+ok 9 - optimistic rollback keeps a later independent change
+  ---
+  duration_ms: 0.672837
+  type: 'test'
+  ...
+# Subtest: ack preserves unaffected day reference
+ok 10 - ack preserves unaffected day reference
+  ---
+  duration_ms: 1.387378
+  type: 'test'
+  ...
+# Subtest: conflict choose server
+ok 11 - conflict choose server
+  ---
+  duration_ms: 0.272792
+  type: 'test'
+  ...
+# Subtest: conflict keep local queues forced retry
+ok 12 - conflict keep local queues forced retry
+  ---
+  duration_ms: 0.253373
+  type: 'test'
+  ...
+# Subtest: seed 520 cards and filter
+ok 13 - seed 520 cards and filter
+  ---
+  duration_ms: 1.934755
+  type: 'test'
+  ...
+# Subtest: metadata increases after edit
+ok 14 - metadata increases after edit
+  ---
+  duration_ms: 0.15828
+  type: 'test'
+  ...
+# Subtest: editing and moving a card is one undoable change
+ok 15 - editing and moving a card is one undoable change
+  ---
+  duration_ms: 0.315597
+  type: 'test'
+  ...
+# Subtest: failed edit and move restores the original card and totals
+ok 16 - failed edit and move restores the original card and totals
+  ---
+  duration_ms: 0.980954
+  type: 'test'
+  ...
+# Subtest: last-write-wins ignores an older timestamp
+ok 17 - last-write-wins ignores an older timestamp
+  ---
+  duration_ms: 3.555486
+  type: 'test'
+  ...
+1..17
+# tests 17
+# suites 0
+# pass 17
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 82.93469
